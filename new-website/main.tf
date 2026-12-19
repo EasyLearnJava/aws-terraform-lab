@@ -17,7 +17,7 @@ module "website" {
   source = "./modules/s3_website"
 
   # must be globally unique across all AWS accounts
-  bucket_name = "aws-terraform-lab-4431ap7o"
+  bucket_name = "aws-terraform-lab-517"
   index_file  = "${path.module}/index.html"
 }
 
